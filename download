@@ -1,0 +1,22 @@
+# Secrets — never commit these
+.env
+secrets.json
+*_token*
+*_api_key*
+
+# Pipeline output data
+runs/
+latest/
+_audio_tmp/
+*.part
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
